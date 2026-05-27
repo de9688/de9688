@@ -32,4 +32,5 @@ This account is being organized around practical Web3 security research, chain-f
 - [czb-web3-security-research](https://github.com/de9688/czb-web3-security-research): public Web3 security research notes and defensive wallet-risk analysis.
 - [czb-chain-forensics-playbooks](https://github.com/de9688/czb-chain-forensics-playbooks): on-chain tracing, evidence handling, and escalation playbooks.
 - [czb-incident-response-checklists](https://github.com/de9688/czb-incident-response-checklists): crypto incident-response checklists and intake templates.
+- [czb-chain-risk-verification-tools](https://github.com/de9688/czb-chain-risk-verification-tools): read-only BTC/LTC query helpers, address-risk templates, and assessment records.
 - [news.czb.com](https://github.com/de9688/news.czb.com): CZB public research/news infrastructure.
