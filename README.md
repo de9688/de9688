@@ -26,3 +26,10 @@ CZB publishes public-facing research notes and operational methods for teams tha
 ## Repository Direction
 
 This account is being organized around practical Web3 security research, chain-forensics playbooks, and incident-response resources. Older unrelated projects have been retired so the public profile stays aligned with CZB's security research positioning.
+
+## Public Repositories
+
+- [czb-web3-security-research](https://github.com/de9688/czb-web3-security-research): public Web3 security research notes and defensive wallet-risk analysis.
+- [czb-chain-forensics-playbooks](https://github.com/de9688/czb-chain-forensics-playbooks): on-chain tracing, evidence handling, and escalation playbooks.
+- [czb-incident-response-checklists](https://github.com/de9688/czb-incident-response-checklists): crypto incident-response checklists and intake templates.
+- [news.czb.com](https://github.com/de9688/news.czb.com): CZB public research/news infrastructure.
